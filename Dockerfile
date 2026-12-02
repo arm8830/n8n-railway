@@ -1,3 +1,3 @@
-FROM n8nio/n8n:latest
+FROM n8nio/n8n:2.38.7@sha256:a8c95f75c6fdf65f5f2b7a7b354744eaa1c62bb911b5c00af6499c3f38e4cd32
 
 USER root
